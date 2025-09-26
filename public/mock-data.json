@@ -1,0 +1,82 @@
+[
+  {
+    "id": "t1",
+    "title": "Explore the Wonders of Paris",
+    "destination": "Paris",
+    "duration": 5,
+    "price": 1299,
+    "description": "Discover iconic landmarks like the Eiffel Tower and Louvre Museum, stroll through charming streets, and savor world-class cuisine."
+  },
+  {
+    "id": "t2",
+    "title": "Beach Getaway in Bali",
+    "destination": "Bali",
+    "duration": 7,
+    "price": 1499,
+    "description": "Relax on pristine beaches, explore lush rice terraces, and experience the rich culture and spirituality of Bali."
+  },
+  {
+    "id": "t3",
+    "title": "New York City Highlights",
+    "destination": "New York",
+    "duration": 4,
+    "price": 999,
+    "description": "Visit Times Square, Central Park, and the Statue of Liberty while enjoying the energy and diversity of NYC."
+  },
+  {
+    "id": "t4",
+    "title": "Tokyo Tech and Tradition",
+    "destination": "Tokyo",
+    "duration": 6,
+    "price": 1899,
+    "description": "Experience the perfect blend of cutting-edge technology and ancient traditions, from Shibuya Crossing to historic temples."
+  },
+  {
+    "id": "t5",
+    "title": "Romantic Escape to Venice",
+    "destination": "Venice",
+    "duration": 3,
+    "price": 899,
+    "description": "Glide along the canals in a gondola, explore historic piazzas, and indulge in authentic Italian cuisine."
+  },
+  {
+    "id": "t6",
+    "title": "Safari Adventure in Kenya",
+    "destination": "Kenya",
+    "duration": 8,
+    "price": 2399,
+    "description": "Witness breathtaking wildlife on game drives, visit Maasai villages, and take in the stunning African landscapes."
+  },
+  {
+    "id": "t7",
+    "title": "Discover the Swiss Alps",
+    "destination": "Zurich",
+    "duration": 5,
+    "price": 1799,
+    "description": "Ride scenic trains through snow-capped mountains, explore charming alpine towns, and enjoy Swiss chocolate and cheese."
+  },
+  {
+    "id": "t8",
+    "title": "Sydney and the Great Barrier Reef",
+    "destination": "Sydney",
+    "duration": 9,
+    "price": 2599,
+    "description": "Tour the Sydney Opera House, relax on Bondi Beach, and snorkel among vibrant coral reefs and marine life."
+  },
+  {
+    "id": "t9",
+    "title": "Cultural Journey through Rajasthan",
+    "destination": "Jaipur",
+    "duration": 7,
+    "price": 1399,
+    "description": "Explore majestic forts and palaces, vibrant bazaars, and the rich heritage of northwestern India."
+  },
+  {
+    "id": "t10",
+    "title": "Icelandic Ring Road Adventure",
+    "destination": "Reykjavik",
+    "duration": 10,
+    "price": 2999,
+    "description": "Drive around Iceland's Ring Road to see waterfalls, glaciers, black sand beaches, and the Northern Lights."
+  }
+]
