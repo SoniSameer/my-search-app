@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import SearchBox from './components/SearchBox';
 import DestinationFacet from './components/DestinationFacet';
 import ResultsList from './components/ResultsList';
